@@ -1,10 +1,11 @@
 # Devexpress XAF Pessimistic Locking Example
 
+The implementation for persistent classes is fast and easy.
+
 ![Pessimistic locking example](https://repository-images.githubusercontent.com/393750419/9aae4af4-f0c6-494c-8549-fd66b61fe30d)
 
 
 How to implement:
-The implementation for persistent classes is fast and easy.
 1. Add the PessimisticLocker.Module to your project.
 1. Set **OptimisticLocking(false)** in your class
 1. Add the **IPessimisticLocking** interface to your class
