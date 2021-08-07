@@ -1,5 +1,6 @@
 # Devexpress XAF Pessimistic Locking Example
 
+![Pessimistic locking example](https://repository-images.githubusercontent.com/393750419/9aae4af4-f0c6-494c-8549-fd66b61fe30d)
 
 
 How to implement:
