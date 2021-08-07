@@ -7,8 +7,8 @@ How to implement:
 The implementation for persistent classes is fast and easy.
 1. Add the PessimisticLocker.Module to your project.
 1. Set **OptimisticLocking(false)** in your class
-1. Use the **IPessimisticLocking** interface in your class
-1. Implement the Id property in your class
+1. Add the **IPessimisticLocking** interface to your class
+1. Implement the IPessimisticLocking.Id property
 1. Run your application
 
 Examples:
