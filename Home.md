@@ -8,7 +8,7 @@ The implementation for persistent classes is fast and easy.
 1. Set **OptimisticLocking(false)** in your class
 1. Use the **IPessimisticLocking** interface in your class
 1. Implement the Id property in your class
-1. Run you application
+1. Run your application
 
 Examples:
 
